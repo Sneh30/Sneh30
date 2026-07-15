@@ -11,3 +11,7 @@ Currently exploring:
 - Embedded AI (ESP32/Raspberry Pi)
 
 Always building. Always learning.
+
+---
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-%2307070a.svg?style=for-the-badge\&logo=vercel\&logoColor=white)](https://sneh30.github.io/portfolio/)
